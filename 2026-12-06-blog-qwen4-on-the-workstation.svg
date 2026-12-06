@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" font-family="DejaVu Sans, sans-serif">
+  <rect width="1200" height="630" fill="#0f172a"/>
+  <text x="60" y="80" fill="#f8fafc" font-size="40" font-weight="bold">Qwen4 · 64K context · one 24 GiB GPU</text>
+  <text x="60" y="122" fill="#94a3b8" font-size="24">Hot path on the GPU, mixture-of-experts weights in system RAM</text>
+
+  <!-- GPU -->
+  <rect x="60" y="170" width="500" height="330" rx="18" fill="#1e293b" stroke="#22c55e" stroke-width="3"/>
+  <text x="85" y="212" fill="#22c55e" font-size="26" font-weight="bold">GPU VRAM · 24 GiB</text>
+  <rect x="85" y="235" width="450" height="190" rx="10" fill="#14532d"/>
+  <rect x="85" y="235" width="450" height="190" rx="10" fill="none" stroke="#4ade80" stroke-width="2"/>
+  <text x="105" y="275" fill="#f0fdf4" font-size="22">Attention + shared weights</text>
+  <text x="105" y="310" fill="#f0fdf4" font-size="22">64K KV cache</text>
+  <text x="105" y="400" fill="#bbf7d0" font-size="34" font-weight="bold">16.8 GB</text>
+  <rect x="85" y="435" width="450" height="45" rx="10" fill="none" stroke="#64748b" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="105" y="465" fill="#94a3b8" font-size="20">7.5 GB kept free (FIT_TARGET)</text>
+
+  <!-- RAM -->
+  <rect x="640" y="170" width="500" height="330" rx="18" fill="#1e293b" stroke="#38bdf8" stroke-width="3"/>
+  <text x="665" y="212" fill="#38bdf8" font-size="26" font-weight="bold">System RAM · 128 GB</text>
+  <g fill="#0c4a6e" stroke="#7dd3fc" stroke-width="2">
+    <rect x="665" y="235" width="100" height="60" rx="8"/><rect x="780" y="235" width="100" height="60" rx="8"/>
+    <rect x="895" y="235" width="100" height="60" rx="8"/><rect x="1010" y="235" width="100" height="60" rx="8"/>
+    <rect x="665" y="310" width="100" height="60" rx="8"/><rect x="780" y="310" width="100" height="60" rx="8"/>
+    <rect x="895" y="310" width="100" height="60" rx="8"/><rect x="1010" y="310" width="100" height="60" rx="8"/>
+  </g>
+  <text x="665" y="400" fill="#e0f2fe" font-size="22">Experts, a few used per token</text>
+  <text x="665" y="445" fill="#bae6fd" font-size="34" font-weight="bold">~11 GB</text>
+  <text x="790" y="445" fill="#94a3b8" font-size="22">of 128 GB</text>
+
+  <!-- arrow -->
+  <path d="M565 335 L635 335" stroke="#f8fafc" stroke-width="4"/>
+  <path d="M625 325 L637 335 L625 345 Z" fill="#f8fafc"/>
+  <path d="M575 325 L563 335 L575 345 Z" fill="#f8fafc"/>
+
+  <text x="60" y="555" fill="#f8fafc" font-size="30" font-weight="bold">53.6 tok/s generation</text>
+  <text x="470" y="555" fill="#f8fafc" font-size="30" font-weight="bold">1,633 tok/s prompt</text>
+  <text x="850" y="555" fill="#f8fafc" font-size="30" font-weight="bold">28.4 GB model</text>
+  <text x="60" y="605" fill="#94a3b8" font-size="20">AMD Radeon RX 7900 XTX (24 GB) · AMD Ryzen 9 5900X (12 cores / 24 threads) · 128 GB DDR4</text>
+</svg>
