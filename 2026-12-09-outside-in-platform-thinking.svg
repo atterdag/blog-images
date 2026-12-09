@@ -1,93 +1,99 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" font-family="DejaVu Sans, sans-serif">
   <rect width="1200" height="675" fill="#ffffff"/>
-  <text x="60" y="62" fill="#0f172a" font-size="34" font-weight="bold">Journeys nest. Objectives are set downwards.</text>
-  <text x="60" y="98" fill="#475569" font-size="20">The customer sees the top line. The platform team sees the columns. Failures hide in the seams.</text>
+  <text x="70" y="56" fill="#0f172a" font-size="32" font-weight="bold">Every product is green. The order is still late.</text>
+  <text x="70" y="90" fill="#475569" font-size="19">Journeys nest: the business journey depends on services, the services on platform journeys.</text>
 
-  <!-- Downward arrow -->
-  <line x1="78" y1="130" x2="78" y2="630" stroke="#0f172a" stroke-width="4"/>
-  <polygon points="66,626 90,626 78,650" fill="#0f172a"/>
-  <text transform="translate(56,390) rotate(-90)" text-anchor="middle" fill="#0f172a" font-size="17" font-weight="bold">OBJECTIVES SET DOWNWARDS</text>
+  <!-- Side arrows -->
+  <line x1="36" y1="120" x2="36" y2="610" stroke="#0f766e" stroke-width="4"/>
+  <polygon points="25,606 47,606 36,628" fill="#0f766e"/>
+  <text transform="translate(24,370) rotate(-90)" text-anchor="middle" fill="#0f766e" font-size="15" font-weight="bold">OBJECTIVES FLOW DOWN</text>
+  <line x1="1164" y1="628" x2="1164" y2="140" stroke="#6d28d9" stroke-width="4"/>
+  <polygon points="1153,142 1175,142 1164,120" fill="#6d28d9"/>
+  <text transform="translate(1186,370) rotate(90)" text-anchor="middle" fill="#6d28d9" font-size="15" font-weight="bold">INDICATORS COME UP</text>
 
-  <!-- Level labels -->
-  <g font-size="17" fill="#334155" font-weight="bold">
-    <text x="110" y="160">Business journey</text>
-    <text x="110" y="234">Delivery team</text>
-    <text x="110" y="254">services</text>
-    <text x="110" y="315">Platform products</text>
+  <!-- Row labels -->
+  <g fill="#334155" font-size="17" font-weight="bold">
+    <text x="70" y="168">Business</text><text x="70" y="189">journey</text>
+    <text x="70" y="290">Delivery team</text><text x="70" y="311">services</text>
+    <text x="70" y="440">Platform</text><text x="70" y="461">journey</text>
+  </g>
+  <text x="70" y="484" fill="#64748b" font-size="14">Order a database</text>
+  <text x="70" y="501" fill="#64748b" font-size="14">and connect to it</text>
+
+  <!-- Business journey steps -->
+  <g fill="#0f766e">
+    <rect x="270" y="145" width="190" height="56" rx="8"/>
+    <rect x="710" y="145" width="190" height="56" rx="8"/>
+  </g>
+  <rect x="490" y="145" width="190" height="56" rx="8" fill="#ffffff" stroke="#dc2626" stroke-width="3"/>
+  <rect x="930" y="145" width="190" height="56" rx="8" fill="#dc2626"/>
+  <g fill="#ffffff" font-size="18" text-anchor="middle">
+    <text x="365" y="179">Order placed</text>
+    <text x="585" y="179" fill="#dc2626" font-weight="bold">Stock delayed</text>
+    <text x="805" y="179">Packed</text>
+    <text x="1025" y="179" font-weight="bold">Delivered late</text>
+  </g>
+  <g fill="#0f766e">
+    <polygon points="462,166 486,173 462,180"/>
+    <polygon points="682,166 706,173 682,180"/>
+    <polygon points="902,166 926,173 902,180"/>
   </g>
 
-  <!-- Business journey -->
-  <rect x="340" y="128" width="820" height="52" rx="10" fill="#0f766e"/>
-  <text x="750" y="161" text-anchor="middle" fill="#ffffff" font-size="21" font-weight="bold">An order ships on time</text>
+  <!-- Dependencies: steps to services -->
+  <g stroke="#94a3b8" stroke-width="2.5">
+    <line x1="365" y1="201" x2="365" y2="268"/>
+    <line x1="805" y1="201" x2="915" y2="268"/>
+    <line x1="1025" y1="201" x2="915" y2="268"/>
+  </g>
+
+  <line x1="585" y1="201" x2="585" y2="268" stroke="#dc2626" stroke-width="3" stroke-dasharray="7 5"/>
 
   <!-- Services -->
-  <g stroke="#0f766e" stroke-width="2.5">
-    <line x1="476" y1="180" x2="476" y2="212"/>
-    <line x1="750" y1="180" x2="750" y2="212"/>
-    <line x1="1024" y1="180" x2="1024" y2="212"/>
-  </g>
   <g fill="#1d4ed8">
-    <rect x="340" y="212" width="272" height="46" rx="8"/>
-    <rect x="614" y="212" width="272" height="46" rx="8"/>
-    <rect x="888" y="212" width="272" height="46" rx="8"/>
+    <rect x="270" y="268" width="190" height="50" rx="8"/>
+    <rect x="800" y="268" width="230" height="50" rx="8"/>
   </g>
-  <g fill="#ffffff" font-size="19" text-anchor="middle">
-    <text x="476" y="242">Order service</text>
-    <text x="750" y="242">Stock service</text>
-    <text x="1024" y="242">Shipping service</text>
-  </g>
-  <g stroke="#1d4ed8" stroke-width="2.5" stroke-dasharray="6 5">
-    <line x1="750" y1="258" x2="750" y2="288"/>
+  <rect x="490" y="268" width="190" height="50" rx="8" fill="#1d4ed8" stroke="#dc2626" stroke-width="4"/>
+  <g fill="#ffffff" font-size="18" text-anchor="middle">
+    <text x="365" y="299">Order service</text>
+    <text x="585" y="299">Stock service</text>
+    <text x="915" y="299">Shipping service</text>
   </g>
 
-  <!-- Product columns -->
-  <g fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2">
-    <rect x="340" y="290" width="150" height="350" rx="8"/>
-    <rect x="507" y="290" width="150" height="350" rx="8"/>
-    <rect x="674" y="290" width="150" height="350" rx="8"/>
-    <rect x="841" y="290" width="150" height="350" rx="8"/>
-    <rect x="1008" y="290" width="150" height="350" rx="8"/>
+  <!-- Stock service depends on the platform journey -->
+  <line x1="585" y1="318" x2="585" y2="408" stroke="#dc2626" stroke-width="3" stroke-dasharray="7 5"/>
+  <text x="597" y="372" fill="#dc2626" font-size="15">cannot connect to its database</text>
+
+  <!-- Platform journey: products in a chain -->
+  <g fill="#dcfce7" stroke="#16a34a" stroke-width="3">
+    <rect x="270" y="410" width="190" height="80" rx="10"/>
+    <rect x="490" y="410" width="190" height="80" rx="10"/>
+    <rect x="710" y="410" width="190" height="80" rx="10"/>
+    <rect x="930" y="410" width="190" height="80" rx="10"/>
   </g>
-  <g fill="#334155" font-size="16" font-weight="bold" text-anchor="middle">
-    <text x="415" y="318">CI/CD</text>
-    <text x="582" y="318">Container</text>
-    <text x="582" y="338">platform</text>
-    <text x="749" y="318">Database</text>
-    <text x="916" y="318">Identity</text>
-    <text x="1083" y="318">Network</text>
+  <g fill="#14532d" font-size="17" font-weight="bold" text-anchor="middle">
+    <text x="365" y="445" font-size="16">Container platform</text>
+    <text x="585" y="445">Database</text>
+    <text x="805" y="445">Identity</text>
+    <text x="1025" y="445">Network</text>
+  </g>
+  <g fill="#16a34a" font-size="15" text-anchor="middle">
+    <text x="365" y="473">✓ SLO met</text>
+    <text x="585" y="473">✓ SLO met</text>
+    <text x="805" y="473">✓ SLO met</text>
+    <text x="1025" y="473">✓ SLO met</text>
+  </g>
+  <g stroke="#16a34a" stroke-width="4">
+    <line x1="460" y1="450" x2="490" y2="450"/>
+    <line x1="900" y1="450" x2="930" y2="450"/>
   </g>
 
-  <!-- Platform journeys label -->
-  <g font-size="17" fill="#6d28d9" font-weight="bold">
-    <text x="110" y="378">Platform journeys</text>
-  </g>
-  <g font-size="16" fill="#334155">
-    <text x="110" y="420">Merge to production</text>
-    <text x="110" y="500">Order a database</text>
-    <text x="110" y="520">and connect</text>
-    <text x="110" y="590">Recover to a</text>
-    <text x="110" y="610">point in time</text>
-  </g>
-
-  <!-- Journey 1: merge to production -->
-  <line x1="350" y1="415" x2="1140" y2="415" stroke="#6d28d9" stroke-width="5"/>
-  <polygon points="1138,405 1156,415 1138,425" fill="#6d28d9"/>
-  <g fill="#6d28d9"><circle cx="415" cy="415" r="10"/><circle cx="582" cy="415" r="10"/><circle cx="916" cy="415" r="10"/><circle cx="1083" cy="415" r="10"/></g>
-
-  <!-- Journey 2: order a database and connect -->
-  <line x1="517" y1="505" x2="1140" y2="505" stroke="#6d28d9" stroke-width="5"/>
-  <polygon points="1138,495 1156,505 1138,515" fill="#6d28d9"/>
-  <g fill="#6d28d9"><circle cx="582" cy="505" r="10"/><circle cx="749" cy="505" r="10"/><circle cx="916" cy="505" r="10"/><circle cx="1083" cy="505" r="10"/></g>
-
-  <!-- Seam failure between Database and Identity -->
-  <circle cx="832" cy="505" r="24" fill="none" stroke="#dc2626" stroke-width="4"/>
-  <line x1="820" y1="493" x2="844" y2="517" stroke="#dc2626" stroke-width="4"/>
-  <line x1="844" y1="493" x2="820" y2="517" stroke="#dc2626" stroke-width="4"/>
-  <text x="832" y="555" text-anchor="middle" fill="#dc2626" font-size="15" font-weight="bold">Every product green,</text>
-  <text x="832" y="574" text-anchor="middle" fill="#dc2626" font-size="15" font-weight="bold">the journey still fails</text>
-
-  <!-- Journey 3: recover to a point in time -->
-  <line x1="684" y1="600" x2="975" y2="600" stroke="#6d28d9" stroke-width="5"/>
-  <polygon points="973,590 991,600 973,610" fill="#6d28d9"/>
-  <g fill="#6d28d9"><circle cx="749" cy="600" r="10"/><circle cx="916" cy="600" r="10"/></g>
+  <!-- The seam between Database and Identity -->
+  <line x1="680" y1="450" x2="710" y2="450" stroke="#dc2626" stroke-width="4"/>
+  <circle cx="695" cy="450" r="17" fill="#ffffff" stroke="#dc2626" stroke-width="4"/>
+  <line x1="686" y1="441" x2="704" y2="459" stroke="#dc2626" stroke-width="4"/>
+  <line x1="704" y1="441" x2="686" y2="459" stroke="#dc2626" stroke-width="4"/>
+  <line x1="695" y1="467" x2="695" y2="530" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6 5"/>
+  <text x="695" y="556" text-anchor="middle" fill="#dc2626" font-size="18" font-weight="bold">The seam: no product owns it, and no dashboard shows it</text>
+  <text x="695" y="584" text-anchor="middle" fill="#475569" font-size="16">So measure the journey across the products</text>
 </svg>
